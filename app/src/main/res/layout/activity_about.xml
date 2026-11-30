@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fitsSystemWindows="true"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingTop="16dp"
+        android:paddingBottom="24dp">
+
+        <!-- 1. Profile Photo / Logo -->
+        <ImageView
+            android:id="@+id/ivStudentPhoto"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginTop="8dp"
+            android:contentDescription="Student Photo"
+            android:scaleType="centerCrop"
+            android:src="@drawable/student_photo" />
+
+        <!-- 2. Student Information Card -->
+        <TextView
+            android:id="@+id/tvStudentInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@color/surface_white"
+            android:elevation="2dp"
+            android:lineSpacingExtra="4dp"
+            android:padding="16dp"
+            android:text="Application: WattBill\nFull Name: MUHAMMAD NAZMI HAKIM BIN ABDUL RAHMAN\nStudent ID: 2024672746\nCourse: ICT602 - Mobile Technology"
+            android:textColor="@color/text_dark"
+            android:textSize="14sp" />
+
+        <!-- 3. Usage Guide Card -->
+        <TextView
+            android:id="@+id/tvInstructions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="@color/surface_white"
+            android:elevation="2dp"
+            android:lineSpacingExtra="4dp"
+            android:padding="16dp"
+            android:text="How to Use WattBill:\n1. Tap a month (Jan - Dec).\n2. Enter electricity usage between 1 and 1000 kWh (rebate % is determined automatically by tariff block).\n3. Tap 'Calculate &amp; Save' to view Total Charges and Final Cost on the same page and save locally.\n4. Tap 'View Saved Bills' to view Month &amp; Final Cost in a list. Tap any item to view details, edit, or delete."
+            android:textColor="@color/text_dark"
+            android:textSize="14sp" />
+
+        <!-- 4. GitHub Link Card -->
+        <TextView
+            android:id="@+id/tvGithubLink"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:autoLink="web"
+            android:background="@color/surface_white"
+            android:elevation="2dp"
+            android:lineSpacingExtra="4dp"
+            android:linksClickable="true"
+            android:padding="16dp"
+            android:text="GitHub Repository:\nhttps://github.com/NAZMI-HAKIM/WattBill.git"
+            android:textColor="@color/text_dark"
+            android:textColorLink="@color/primary_teal"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- 5. Copyright -->
+        <TextView
+            android:id="@+id/tvCopyright"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:lineSpacingExtra="2dp"
+            android:text="© 2026 Muhammad Nazmi Hakim Bin Abdul Rahman.\nAll Rights Reserved."
+            android:textColor="@color/text_muted"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+</ScrollView>
